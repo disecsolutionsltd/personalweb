@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gautham Krishna | Creative Developer & Startup Founder</title>
+  <meta name="description"
+    content="Personal portfolio and interactive retro-neobrutalist workspace of Gautham Krishna, a software engineer crafting highly interactive web experiences.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Link Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top bar (OS panel style) -->
+  <header class="os-header" id="main-header">
+    <div class="os-logo">
+      <span class="logo-pixel">GK</span>
+      <span class="logo-subtitle">[v1.0.4]</span>
+    </div>
+
+    <nav class="os-nav">
+      <a href="#welcome-sec" class="nav-item active" id="nav-home">HOME</a>
+      <a href="#projects-sec" class="nav-item" id="nav-projects">PROJECTS</a>
+      <a href="#interactive-sec" class="nav-item" id="nav-play">PLAYGROUND</a>
+      <a href="#contact-sec" class="nav-item" id="nav-contact">CONTACT</a>
+    </nav>
+
+    <div class="os-actions">
+      <div class="status-indicator">
+        <span class="status-dot green" id="status-dot"></span>
+        <span class="status-text" id="status-text">STATUS: AVAILABLE</span>
+      </div>
+
+      <!-- Retro Theme Switcher -->
+      <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">🌙</span>
+        <span class="toggle-label">NOIR</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Desktop canvas -->
+  <main class="desktop-canvas">
+
+    <!-- Top-level Grid Layout -->
+    <div class="desktop-grid">
+
+      <!-- LEFT COLUMN: Intro & Skills -->
+      <div class="grid-column column-left" id="welcome-sec">
+
+        <!-- Welcome Window -->
+        <section class="window-card welcome-card" id="welcome-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">WELCOME.EXE</div>
+          </div>
+          <div class="window-content">
+            <span class="card-tag">CREATIVE TECHNOLOGIST</span>
+            <h1 class="hero-title">HEY, I'M <br><span class="highlight-cyan">GAUTHAM KRISHNA</span></h1>
+            <p class="hero-bio">
+              A software developer sculpting clean code & interactive interfaces from Calicut, India.
+              Crafting creative digital solutions with high performance and neobrutalist aesthetics.
+            </p>
+
+            <div class="social-links">
+              <a href="https://github.com/gauthamkrishna1312" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary social-btn" id="btn-github">
+                <span>GITHUB ↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/gauthamkrishna1312" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary social-btn" id="btn-linkedin">
+                <span>LINKEDIN ↗</span>
+              </a>
+            </div>
+
+            <a href="#projects-sec" class="btn btn-primary btn-block cta-btn" id="btn-view-projects">
+              <span>EXPLORE PROJECTS [↓]</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Tools of Choice Window -->
+        <section class="window-card skills-card" id="skills-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">TOOLS_OF_CHOICE.SYS</div>
+          </div>
+          <div class="window-content">
+            <h2 class="section-subtitle">CORE CAPABILITIES</h2>
+
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">TypeScript / JavaScript</span>
+                  <span class="skill-level">95%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-bar bg-neon-green" style="width: 95%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">React / Next.js</span>
+                  <span class="skill-level">90%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-bar bg-cyan" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python / AI Integrations</span>
+                  <span class="skill-level">85%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-bar bg-coral" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Go (Golang)</span>
+                  <span class="skill-level">75%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-bar bg-yellow" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">CSS3 / Web UI Design</span>
+                  <span class="skill-level">92%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-bar bg-neon-green" style="width: 92%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="terminal-hint">
+              <span class="hint-symbol">&gt;&gt;</span> Core stacks initialized. Ready to compile.
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- MIDDLE COLUMN: Synth Pad & Interactive Terminal -->
+      <div class="grid-column column-middle" id="interactive-sec">
+
+        <!-- Synth Pad Window -->
+        <section class="window-card synth-card" id="synth-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">PIXEL_SYNTH.WAV</div>
+          </div>
+          <div class="window-content">
+
+            <!-- Synth Controls -->
+            <div class="synth-dials">
+              <div class="dial-container">
+                <label for="dial-volume">VOLUME</label>
+                <div class="dial-wrapper">
+                  <input type="range" id="dial-volume" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+                  <span class="dial-val" id="val-volume">50%</span>
+                </div>
+              </div>
+
+              <div class="dial-container">
+                <label for="dial-octave">OCTAVE</label>
+                <div class="dial-wrapper">
+                  <input type="range" id="dial-octave" min="2" max="6" step="1" value="4" aria-label="Octave">
+                  <span class="dial-val" id="val-octave">C4</span>
+                </div>
+              </div>
+
+              <div class="dial-container">
+                <label for="synth-wave">WAVEFORM</label>
+                <div class="select-wrapper">
+                  <select id="synth-wave" aria-label="Waveform">
+                    <option value="square">SQUARE █</option>
+                    <option value="sine" selected>SINE 〰</option>
+                    <option value="triangle">TRIANGLE ▲</option>
+                    <option value="sawtooth">SAWTOOTH ◣</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pad grid (16 keys representing notes) -->
+            <div class="synth-grid">
+              <button class="synth-pad pad-c" data-note="C" id="pad-c" aria-label="Play C note"><span>C</span></button>
+              <button class="synth-pad pad-cs" data-note="C#" id="pad-cs"
+                aria-label="Play C sharp note"><span>C#</span></button>
+              <button class="synth-pad pad-d" data-note="D" id="pad-d" aria-label="Play D note"><span>D</span></button>
+              <button class="synth-pad pad-ds" data-note="D#" id="pad-ds"
+                aria-label="Play D sharp note"><span>D#</span></button>
+
+              <button class="synth-pad pad-e" data-note="E" id="pad-e" aria-label="Play E note"><span>E</span></button>
+              <button class="synth-pad pad-f" data-note="F" id="pad-f" aria-label="Play F note"><span>F</span></button>
+              <button class="synth-pad pad-fs" data-note="F#" id="pad-fs"
+                aria-label="Play F sharp note"><span>F#</span></button>
+              <button class="synth-pad pad-g" data-note="G" id="pad-g" aria-label="Play G note"><span>G</span></button>
+
+              <button class="synth-pad pad-gs" data-note="G#" id="pad-gs"
+                aria-label="Play G sharp note"><span>G#</span></button>
+              <button class="synth-pad pad-a" data-note="A" id="pad-a" aria-label="Play A note"><span>A</span></button>
+              <button class="synth-pad pad-as" data-note="A#" id="pad-as"
+                aria-label="Play A sharp note"><span>A#</span></button>
+              <button class="synth-pad pad-b" data-note="B" id="pad-b" aria-label="Play B note"><span>B</span></button>
+
+              <button class="synth-pad pad-c-oct" data-note="C+" id="pad-c-oct"
+                aria-label="Play high C note"><span>C+1</span></button>
+              <button class="synth-pad pad-cs-oct" data-note="C#+" id="pad-cs-oct"
+                aria-label="Play high C sharp note"><span>C#+1</span></button>
+              <button class="synth-pad pad-d-oct" data-note="D+" id="pad-d-oct"
+                aria-label="Play high D note"><span>D+1</span></button>
+              <button class="synth-pad pad-ds-oct" data-note="D#+" id="pad-ds-oct"
+                aria-label="Play high D sharp note"><span>D#+1</span></button>
+            </div>
+
+            <div class="synth-instruction">
+              <span>EXPERIMENT // PLAY MUSIC // CLICK TO ACTIVATE AUDIO</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Vibe Terminal Console -->
+        <section class="window-card terminal-card" id="terminal-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">VIBE_TERMINAL.SH</div>
+          </div>
+          <div class="window-content terminal-body">
+            <div class="terminal-output" id="terminal-output">
+              <div class="line">Initializing Gautham's digital realm... done.</div>
+              <div class="line">Type <span class="highlight-yellow">help</span> to view available terminal actions.
+              </div>
+            </div>
+            <form class="terminal-input-row" id="terminal-form">
+              <label for="terminal-input" class="prompt">gautham@workspace:~$</label>
+              <input type="text" id="terminal-input" autocomplete="off" aria-label="Terminal Prompt"
+                placeholder="enter command...">
+            </form>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- RIGHT COLUMN: Projects & Score Clicker -->
+      <div class="grid-column column-right" id="projects-sec">
+
+        <!-- Selected Projects Window -->
+        <section class="window-card projects-card" id="projects-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">SELECTED_PROJECTS.LOG</div>
+          </div>
+          <div class="window-content">
+            <div class="projects-list">
+
+              <!-- Project 1 -->
+              <div class="project-item item-coral">
+                <div class="project-header">
+                  <span class="project-type">[Web App]</span>
+                  <span class="project-date">2026</span>
+                </div>
+                <h3 class="project-name">NEO-DASHBOARD</h3>
+                <p class="project-desc">
+                  An analytics platform styling real-time database transactions with custom charting blocks.
+                </p>
+                <div class="project-tags">
+                  <span>React</span>
+                  <span>D3.js</span>
+                  <span>WebSockets</span>
+                </div>
+                <a href="$" rel="noopener noreferrer" class="project-link"
+                  id="link-project-1">LIVE DEMO ↗</a>
+              </div>
+
+              <!-- Project 2 -->
+              <div class="project-item item-cyan">
+                <div class="project-header">
+                  <span class="project-type">[JS / Audio]</span>
+                  <span class="project-date">2025</span>
+                </div>
+                <h3 class="project-name">PIXEL-SYNTH ENGINE</h3>
+                <p class="project-desc">
+                  Modular canvas synth allowing users to orchestrate 8-bit chip melodies visually.
+                </p>
+                <div class="project-tags">
+                  <span>Web Audio</span>
+                  <span>Canvas API</span>
+                  <span>Vite</span>
+                </div>
+                <a href="#" rel="noopener noreferrer" class="project-link"
+                  id="link-project-2">GITHUB REPO ↗</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Daily Score & Game Widget -->
+        <section class="window-card game-card" id="game-window">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-btn close"></span>
+              <span class="win-btn minimize"></span>
+              <span class="win-btn maximize"></span>
+            </div>
+            <div class="window-title">BUG_SQUASHER.EXE</div>
+            <div class="game-score-panel">
+              <span>SCORE:</span>
+              <span class="score-num" id="game-score">00</span>
+            </div>
+          </div>
+          <div class="window-content game-content">
+            <div class="game-play-area" id="game-play-area">
+              <div class="game-start-overlay" id="game-start-overlay">
+                <button type="button" class="btn btn-primary" id="btn-start-game">START SQUASHING</button>
+                <p class="game-tip">Click incoming bugs (🐛) to boost your score! Avoid letting them escape.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
+
+    <!-- Contact Window Section -->
+    <section class="contact-section" id="contact-sec">
+      <div class="window-card contact-card" id="contact-window">
+        <div class="window-header">
+          <div class="window-controls">
+            <span class="win-btn close"></span>
+            <span class="win-btn minimize"></span>
+            <span class="win-btn maximize"></span>
+          </div>
+          <div class="window-title">TRANSMIT_MESSAGE.EXE</div>
+        </div>
+        <div class="window-content">
+          <div class="contact-grid">
+            <div class="contact-info-panel">
+              <h2 class="contact-title">SAY HELLO!</h2>
+              <p class="contact-desc">
+                Have a project, a suggestion, or just want to jam on some retro synthesis? Drop a line here.
+              </p>
+              <div class="contact-avatar-container">
+                <img src="img/IMG_5752.jpg" alt="Gautham Krishna" class="contact-avatar-img">
+              </div>
+              <div class="contact-details">
+                <div class="detail-row">
+                  <span class="detail-label">LOC:</span>
+                  <span class="detail-val">CALICUT, INDIA</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-label">EMAIL:</span>
+                  <span class="detail-val"><a href="mailto:gautham@workspace.sh"
+                      class="email-link">disec.solutions@gmail.com</a></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label for="form-name">SENDER_NAME:</label>
+                <input type="text" id="form-name" required autocomplete="name" placeholder="John Doe"
+                  class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">SENDER_EMAIL:</label>
+                <input type="email" id="form-email" required autocomplete="email" placeholder="john@example.com"
+                  class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">TRANSMISSION_PAYLOAD:</label>
+                <textarea id="form-message" required rows="4" placeholder="Write your message here..."
+                  class="form-input"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-submit-message">
+                <span>SEND TRANSMISSION [⚡]</span>
+              </button>
+
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="os-footer" id="main-footer">
+    <div class="footer-left">
+      <span>© 2026 GAUTHAM KRISHNA</span>
+    </div>
+    <div class="footer-center">
+      <span>HOSTED ON PRIVATE_SECTOR.NET</span>
+    </div>
+    <div class="footer-right">
+      <span>COMPILED WITH PASSION ⚡</span>
+    </div>
+  </footer>
+
+  <!-- Include App Logic -->
+  <script src="js/app.js"></script>
+</body>
+
+</html>
